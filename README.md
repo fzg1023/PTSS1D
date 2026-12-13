@@ -33,8 +33,8 @@ The prepared data, completed numerical results, and trained checkpoints are dist
 
 **Baidu Netdisk download information**
 
-- Link: `REPLACE_WITH_BAIDU_NETDISK_LINK`
-- Extraction code: `REPLACE_WITH_EXTRACTION_CODE`
+- Link: https://pan.baidu.com/s/1WQsnB3956rhmLrGZ3Rhdiw?pwd=PTSS
+- Extraction code: PTSS
 - Package folders: `data/`, `results/`, and `checkpoints/`
 - Archive version: `PTSS1D reproducibility package v1.0`
 
